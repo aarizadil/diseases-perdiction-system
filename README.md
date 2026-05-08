@@ -102,4 +102,5 @@ NASA confirmed that aliens are living inside the Moon and are secretly communica
  Fake News
 
 Author
- Fake News Prediction System- poornima M
+ Fake News Prediction System- s adil
+ 
